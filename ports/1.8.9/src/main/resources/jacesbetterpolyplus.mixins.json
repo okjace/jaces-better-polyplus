@@ -1,0 +1,31 @@
+{
+  "required": true,
+  "package": "dev.jace.betterpolyplus.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "minVersion": "0.8",
+  "client": [
+    "ButtonWidgetMixin",
+    "GameRendererMixin",
+    "GuiElementMixin",
+    "HudPointerMixin",
+    "ListWidgetMixin",
+    "LobbyAmbienceMixin",
+    "LobbyChromeAccessor",
+    "LobbyChromeMixin",
+    "LobbyDockMixin",
+    "LobbyMusicButtonMixin",
+    "LobbyPageMixin",
+    "LobbySceneMixin",
+    "MinecraftMixin",
+    "ScreenMixin",
+    "ScreenRouterMixin",
+    "ShellFrameMixin",
+    "TextFieldMixin",
+    "TextRendererMixin",
+    "TextureManagerMixin",
+    "WindowMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

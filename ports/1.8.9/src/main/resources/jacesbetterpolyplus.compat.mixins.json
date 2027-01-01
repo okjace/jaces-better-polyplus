@@ -1,0 +1,38 @@
+{
+  "required": false,
+  "package": "dev.jace.betterpolyplus.mixin.compat",
+  "compatibilityLevel": "JAVA_25",
+  "minVersion": "0.8",
+  "client": [
+    "ArgentumTextMixin",
+    "CallButtonsMixin",
+    "CallGroupMixin",
+    "CallInviteMixin",
+    "CallMessageMixin",
+    "CallOverviewMixin",
+    "ChatLinesMixin",
+    "ChatScreenMixin",
+    "ChattingBackgroundMixin",
+    "HudBackgroundMixin",
+    "JoinInvoker",
+    "KeyNameMixin",
+    "LobbyPictureMixin",
+    "MergedHudMixin",
+    "PartyNoticeInvoker",
+    "PolyPlusAddressMixin",
+    "PolyPlusListMixin",
+    "ProgressMixin",
+    "ScoreboardMixin",
+    "SlotHighlightMixin",
+    "TabListMixin",
+    "TooltipMixin",
+    "VanillaHudStyleMixin",
+    "VanillaHudPicturesMixin",
+    "VanillaHudScoreboardMixin",
+    "WidgetTexturesMixin",
+    "WorldPaneMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

@@ -1,0 +1,8 @@
+classTweaker v1 named
+
+accessible field net/minecraft/client/gui/GuiElement drawOffset F
+accessible field net/minecraft/client/gui/screen/game/inventory/InventoryMenuScreen x I
+accessible field net/minecraft/client/gui/screen/game/inventory/InventoryMenuScreen y I
+accessible field net/minecraft/client/gui/screen/game/inventory/InventoryMenuScreen backgroundWidth I
+accessible field net/minecraft/client/gui/screen/game/inventory/InventoryMenuScreen backgroundHeight I
+accessible field net/minecraft/client/gui/screen/menu/options/ControlsListWidget maxKeyNameLength I

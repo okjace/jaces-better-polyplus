@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "jacesbetterpolyplus",
+  "version": "${version}",
+  "name": "Jace's Better PolyPlus",
+  "description": "Brings the OneClient lobby to every menu: its background, music and buttons, with a toggle for each lobby button.",
+  "authors": ["Jace"],
+  "license": "GPL-3.0-only",
+  "environment": "client",
+  "entrypoints": {
+    "client": [{ "adapter": "kotlin", "value": "dev.jace.betterpolyplus.BetterPolyPlus" }]
+  },
+  "accessWidener": "jacesbetterpolyplus.ct",
+  "mixins": ["jacesbetterpolyplus.mixins.json", "jacesbetterpolyplus.compat.mixins.json"],
+  "depends": {
+    "minecraft": "~${minecraft}",
+    "fabricloader": ">=0.19.0",
+    "java": ">=25",
+    "fabric-api": "*",
+    "fabric-language-kotlin": "*",
+    "oneconfigv1": "*",
+    "polyplus": ">=2.8.1 <2.9.0"
+  }
+}

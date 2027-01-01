@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "package": "dev.jace.betterpolyplus.mixin.compat",
+  "compatibilityLevel": "JAVA_25",
+  "minVersion": "0.8",
+  "client": ["CallButtonsMixin", "CallGroupMixin", "CallInviteMixin", "CallMessageMixin", "CallOverviewMixin", "ChatLinesMixin", "ChatScreenMixin", "HudBackgroundMixin", "LoadingScreensMixin", "LobbyDuringConfigurationMixin", "LobbyPictureMixin", "MergedHudMixin", "ModDescriptionMixin", "ModListMixin", "ScoreboardMixin", "GeyserMessageMixin", "GeyserMixin", "HostRowInvoker", "HostSetupMixin", "JoinInvoker", "PartyNoticeInvoker", "PolyPlusAddressMixin", "ServerChannelsAccessor", "WorldEditMixin", "WorldPaneMixin", "TabListMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
